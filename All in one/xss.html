@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>DOM XSS</h2>
+    <p id="msg"></p>
+
+    <script>
+        document.getElementById("msg").innerHTML =
+            "Message: " + location.hash.substring(1);
+    </script>
+</body>
+</html>

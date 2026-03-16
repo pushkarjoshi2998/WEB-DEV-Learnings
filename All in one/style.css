@@ -1,0 +1,197 @@
+/* inline style(1000)> id selector(100)> class or attribute selector(10)> element selector and psuedo selector(1)> universal selector(0). */
+/* refer also complex specificity addition rules like h1.yellow etc */
+
+/* Exception: transform, filter or perspective properties can also make an element appear as positioned(related to absolute) */
+
+/* p, a, .box, [data-color="primary"]{
+    background-color: #000;
+} */
+
+/* .box:nth-child(odd){
+    background-color: blanchedalmond;
+} */
+
+html {
+    overflow: auto;
+    /* overflow: auto hidden */
+}
+
+body {
+    background-color: rgb(28, 80, 98);
+}
+
+body::before {
+    content: "ALL CSS AND HTML";
+}
+
+body::selection {
+    background-color: rgb(58, 163, 20);
+}
+
+td {
+    border: 2px solid black;
+}
+
+caption {
+    background-color: rgb(144, 125, 16)
+}
+
+#a10 {
+    color: brown;
+}
+
+.a1 {
+    color: gold !important;
+}
+
+.b2 {
+    background-color: beige;
+}
+
+a:hover {
+    color: rgb(240, 10, 168);
+}
+
+a {
+    color: yellow;
+    padding: 10px;
+    margin: 5px;
+    border: 2px solid cyan;
+    box-sizing: border-box;
+    position: fixed;
+}
+
+.main {
+    padding: 6px;
+    position: absolute;
+    border: 3px solid burlywood;
+}
+
+form {
+    margin: 10px;
+    font-family: 'Poppins';
+    /* font-style: italic; */
+    /* line-height: 4; */
+    /* letter-spacing: 50px; */
+    text-transform: uppercase;
+    text-align: center;
+    width: 500px;
+    box-shadow: 10px 8px 11px 11px #000;
+    text-shadow: 10px 5px 15px #000;
+}
+
+div p:first-child {
+    background-color: yellow;
+    color: red;
+    word-break: break-all;
+}
+
+/* div p {
+    background-color: yellow;
+    color: red;
+    word-break: break-all;
+} */
+
+div p:first-line {
+    background-color: rgb(0, 255, 140);
+    color: rgb(255, 0, 230);
+    word-break: break-all;
+}
+
+div {
+    display: block;
+    color: var(--secondcolor);
+}
+
+.lol {
+    visibility: hidden
+}
+
+.demn {
+    position: sticky;
+    top: 0px;
+    border: 5px solid gold;
+    background-color: whitesmoke;
+    color: var(--color);
+}
+
+ol {
+    list-style: inside url("https://imgs.search.brave.com/0Q895mStz5lX83C_LuCt8X5aYZWtIi-2T77jBGcqUAs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuaWNvbi1pY29u/cy5jb20vMzg4MS9Q/TkcvOTYvZWxkZW5f/cmluZ19pY29uXzI0/NTU3MC5wbmc");
+}
+
+audio {
+    position: fixed;
+    bottom: 0px;
+    right: 0px;
+}
+
+:root {
+    --color: rgba(0, 0, 255, 0.299);
+    --secondcolor: rgb(212, 161, 169);
+}
+
+.H div {
+    background-color: blueviolet;
+    /* margin: 5px; */
+    padding: 10px;
+    width: fit-content;
+    height: fit-content;
+}
+
+.H {
+    display: flex;
+    border: 3px solid black;
+    /* width: fit-content; */
+    /* justify-content: center; */
+    height: 300px;
+    justify-content: space-around;
+    /* align-items: center; one line*/
+    /* flex-direction: column; */
+    flex-wrap: wrap;
+    align-content: center;
+    /*multiple lines*/
+    gap: 30px;
+    flex-grow: 1;
+}
+
+form {
+    background-color: bisque;
+}
+
+.navi {
+    display: flex;
+    gap: 35px;
+    list-style-type: none;
+    border: 3px solid rgba(0, 242, 255, 0.293);
+    justify-content: end;
+    padding: 0px 5px;
+}
+
+nav ul li svg {
+    width: 10px;
+    height: 10px;
+    padding-left: 3px;
+}
+
+nav ul li {
+    cursor: pointer;
+}
+
+nav {
+    position: sticky;
+    top: 40px;
+    background-color: blanchedalmond;
+}
+
+img{
+    object-fit: cover;
+    object-position: top right;
+    width: 466px;
+    height: 488px;
+    /* u can put the img as background also just so that noobs cant download the image and u can do same thing as u did here position and stuff etc */
+    /* background-repeat: no-repeat; images are smol and img starts getting repeated */
+}
+
+.filter1{
+    filter: contrast(900%);
+}

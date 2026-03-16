@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            height: 55px;
+            width: 70px;
+            border: 2px solid black;
+            padding: 5px;
+            margin: 3px;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <div class="box" style="" data-creadedlmaoby="rat">Box 1</div>
+        <div class="box" style="">Box 2</div>
+        <div class="box" style="">Box 3</div>
+        <div class="box" style="">Box 4</div>
+        <div class="box" style="">Box 5</div>
+    </div>
+    <script>
+        let div2 = document.createElement("div")
+        div2.innerHTML = "Box Malicious"
+        div2.setAttribute("class", "box")
+        // div2.classList.add("box") //
+        //toggle also there
+        document.querySelector("body").append(div2)
+        // append, prepend, befor(add before a node), after, replacewith
+
+        // document.querySelector("body").insertAdjacentHTML("afterbegin") beforebegin, beforeend, afterend
+        // same for adjacentHTML, text, element
+
+        document.querySelector(".box").remove()
+    </script>
+    <script src="dom.js"></script>
+    <div class="box">Box 6</div>
+
+
+</body>
+
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="This is a page where a person can view a personalised daily feed and utilities waiting to be accessed!">
+    <title>DayStarter</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Baloo+Bhai+2&family=Poppins:wght@300&display=swap');
+
+        @media only screen and (max-width: 455px) {
+            body {
+                background-color: rgb(223, 169, 178);
+            }
+
+            /* .flex {
+                flex-direction: column;
+            } */
+        }
+
+        @keyframes Animation {
+            from {
+                background-color: black;
+            }
+
+            to {
+                transform: rotate(-50deg) translate(-100px);
+                background-color: rgb(255, 255, 255);
+            }
+
+            /* or u can use 0%{} 20%{} 50%{} 100%{} etc */
+        }
+
+        @keyframes AnimationX {
+            from {
+                left: 0;
+            }
+
+            to {
+                left: 100%;
+                background-color: black;
+            }
+        }
+
+        @keyframes AnimationY {
+            from {
+                bottom: 0;
+            }
+
+            to {
+                bottom: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <ul class="navi">
+            <li>Home <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1"
+                    width="256" height="256" viewBox="0 0 256 256" xml:space="preserve">
+                    <g style="stroke: none; stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: none; fill-rule: nonzero; opacity: 1;"
+                        transform="translate(1.4065934065934016 1.4065934065934016) scale(2.81 2.81)">
+                        <path
+                            d="M 90 24.25 c 0 -0.896 -0.342 -1.792 -1.025 -2.475 c -1.366 -1.367 -3.583 -1.367 -4.949 0 L 45 60.8 L 5.975 21.775 c -1.367 -1.367 -3.583 -1.367 -4.95 0 c -1.366 1.367 -1.366 3.583 0 4.95 l 41.5 41.5 c 1.366 1.367 3.583 1.367 4.949 0 l 41.5 -41.5 C 89.658 26.042 90 25.146 90 24.25 z"
+                            style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;"
+                            transform=" matrix(1 0 0 1 0 0) " stroke-linecap="round" />
+                    </g>
+                </svg></li>
+            <li>Materials <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                    version="1.1" width="256" height="256" viewBox="0 0 256 256" xml:space="preserve">
+                    <g style="stroke: none; stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: none; fill-rule: nonzero; opacity: 1;"
+                        transform="translate(1.4065934065934016 1.4065934065934016) scale(2.81 2.81)">
+                        <path
+                            d="M 90 24.25 c 0 -0.896 -0.342 -1.792 -1.025 -2.475 c -1.366 -1.367 -3.583 -1.367 -4.949 0 L 45 60.8 L 5.975 21.775 c -1.367 -1.367 -3.583 -1.367 -4.95 0 c -1.366 1.367 -1.366 3.583 0 4.95 l 41.5 41.5 c 1.366 1.367 3.583 1.367 4.949 0 l 41.5 -41.5 C 89.658 26.042 90 25.146 90 24.25 z"
+                            style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;"
+                            transform=" matrix(1 0 0 1 0 0) " stroke-linecap="round" />
+                    </g>
+                </svg></li>
+            <li>Contact Us <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                    version="1.1" width="256" height="256" viewBox="0 0 256 256" xml:space="preserve">
+                    <g style="stroke: none; stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: none; fill-rule: nonzero; opacity: 1;"
+                        transform="translate(1.4065934065934016 1.4065934065934016) scale(2.81 2.81)">
+                        <path
+                            d="M 90 24.25 c 0 -0.896 -0.342 -1.792 -1.025 -2.475 c -1.366 -1.367 -3.583 -1.367 -4.949 0 L 45 60.8 L 5.975 21.775 c -1.367 -1.367 -3.583 -1.367 -4.95 0 c -1.366 1.367 -1.366 3.583 0 4.95 l 41.5 41.5 c 1.366 1.367 3.583 1.367 4.949 0 l 41.5 -41.5 C 89.658 26.042 90 25.146 90 24.25 z"
+                            style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;"
+                            transform=" matrix(1 0 0 1 0 0) " stroke-linecap="round" />
+                    </g>
+                </svg></li>
+        </ul>
+    </nav>
+    <button id="btn">EXITTT</button>
+    <button id="btn2">Change content</button>
+
+
+    <div class="flex">
+        <div class="lol">Lol</div>
+        <p class="demn">lol</p>
+        <div class="H">
+            <div style="order: -2;">T</div>
+            <div style="order: -1;">O</div>
+            <div>H</div>
+            <div style="transform: rotateX(45deg);">H</div>
+            <div style="transform: skew(45deg);">H</div>
+            <div style="transform: skew(45deg) rotateX(60deg);">H</div>
+            <div>H</div>
+            <div>H</div>
+            <div>H</div>
+            <div>H</div>
+            <div>H</div>
+            <div>H</div>
+            <div>H</div>
+            <div>H</div>
+            <div>H</div>
+            <div>H</div>
+            <div>H</div>
+            <div>H</div>
+            <div>H</div>
+            <div>H</div>
+            <div>H</div>
+            <div>H</div>
+        </div>
+        <a href="https://www.google.com"
+            style="text-decoration: none; animation: AnimationX 5s linear infinite, AnimationY 1s ease-out infinite alternate">Google</a>
+        <form action="post" style="padding: 20px; ">
+            <div style="color: blueviolet;">
+                <label for="username">Enter name</label>
+                <input type="text" id="username" name="username" placeholder="Enter ur name" required autofocus>
+            </div>
+            <div>
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="female">Male</label>
+                <!-- "for" uk wht it does  -->
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="male">Female</label>
+            </div>
+            <div>
+                <textarea name="Daily" id="" rows="4" cols="50">How are you feeling today?</textarea>
+            </div>
+            <div>
+                <label for="daily">How are you feeling today?</label>
+                <br>
+                <textarea id="daily" name="Daily" id="" rows="4" cols="50"> </textarea>
+            </div>
+            <div style="animation: Animation 5s infinite alternate ;">
+                <label for="yesterday">How was yesterday?</label>
+                <select name="Yesterday" id="yesterday">
+                    <option value="Productive">Productive</option>
+                    <option value="Decent">Decent</option>
+                    <option value="Waste">Waste</option>
+                </select>
+            </div>
+
+        </form>
+        <div>
+            <img height="210" src="img.png" alt="Elden ring">
+            <video src="video.mp4" loop width="400" autoplay controls muted></video>
+            <audio src="02. Opening.mp3" width="100" loop autoplay controls muted></audio>
+        </div>
+        <div>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/FaCG3qFLqu0?si=hWkSBJHh_7X7tqNC"
+                autoplay title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div>
+            <img class="bit" src="img.svg" alt="bitcoin" width="50">
+        </div>
+        <table>
+            <caption>Report</caption>
+            <thead>
+                <tr>
+                    <th class="a1 b2">Name</th>
+                    <th id="a10">Age</th>
+                    <th class="a1">Smash or Pass</th>
+                </tr>
+            </thead>
+            <tbody>
+
+
+                <tr>
+                    <td>Radahn</td>
+                    <td>
+                        <ol type="1">
+                            <li>0?</li>
+                            <li>100000?</li>
+                        </ol>
+                    </td>
+                    <td>Pass</td>
+                </tr>
+
+                <tr>
+                    <td>Miquella</td>
+                    <td>child</td>
+                    <td>Smash</td>
+                </tr>
+            </tbody>
+        </table>
+        <script src="script.js"></script>
+        <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Numquam voluptas totam consequuntur nisi maxime
+            labore consequatur consectetur dignissimos illo, eum vitae possimus odio quasi fugiat explicabo. Aspernatur
+            incidunt cupiditate quod aliquam dolorem natus nulla laudantium vitae. Ducimus, voluptas, beatae quibusdam
+            tenetur doloremque, facilis aspernatur cumque sequi incidunt dignissimos quam ipsum possimus placeat quasi!
+            Aperiam, sed asperiores? Laudantium facere adipisci assumenda veniam est accusantium quo delectus unde
+            explicabo harum, excepturi ullam ab quibusdam libero minima sapiente, et, amet vel. Hic sapiente ad,
+            reprehenderit, beatae ipsam iure soluta sint nesciunt minima laborum in nobis error pariatur itaque aut
+            consequuntur vitae nisi?
+        </p>
+    </div>
+    <img src="https://imgs.search.brave.com/cjy9Mof3SqchXSVRiSJMrmsA-BUbnKRuLQIZFc85pKY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zYW11/cmFpLWdhbWVycy5j/b20vd3AtY29udGVu/dC91cGxvYWRzLzIw/MjIvMDIvRWxkZW4t/UmluZy1BbGwtQ2hh/cmFjdGVyLUxpc3Qt/TWVsaW5hLmpwZw"
+        alt="melina" class="filter1" style="object-fit: contain">
+</body>
+
+</html>
